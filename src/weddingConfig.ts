@@ -33,9 +33,9 @@ export const wedding = {
 
   /**
    * Apps Script web app URL (ends with /exec) that saves RSVPs and wishes.
-   * Deploy google-apps-script/code.gs and paste the URL between the quotes.
+   * If google-apps-script/code.gs is redeployed under a new URL, update it here.
    */
-  googleScriptUrl: '',
+  googleScriptUrl: 'https://script.google.com/macros/s/AKfycbyM2ejAWloTxt7cB4YSpD_L02GALVYPi9UitEVX1m9CTtxC6268hcqqVqDFqpI72hrm/exec',
 };
 
 export const coupleNames = `${wedding.brideName} & ${wedding.groomName}`;
