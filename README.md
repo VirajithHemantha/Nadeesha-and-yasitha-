@@ -1,4 +1,4 @@
-# Nadeesha & Yashita Wedding Invitation
+# Nadeesha & Shaminga Wedding Invitation
 
 ```bash
 npm install

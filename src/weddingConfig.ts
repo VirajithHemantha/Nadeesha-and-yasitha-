@@ -1,7 +1,7 @@
 /** Single source of truth for this couple's details. Change them here only. */
 export const wedding = {
   brideName: 'Nadeesha',
-  groomName: 'Yashita',
+  groomName: 'Shaminga',
   brideParents: ['Mr. Ajith Jayasinghe', 'Mrs. Nirosha Dissanayake'],
   groomParents: ['Mr. Nihal Pathirana', 'Mrs. Seetha Nandani Karunathilaka'],
 
